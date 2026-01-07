@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>para ti, mi betty ❤️</title>
+
+    <style>
+body {
+    margin: 0;
+    height: 100vh;
+    background:
+        linear-gradient(rgba(0, 30, 40, 0.45), rgba(0, 30, 40, 0.45)),
+        url("reinohelado.jpg") no-repeat center center fixed;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Georgia, serif;
+    color: #013;
+}
+
+.contenedor {
+    display: flex;
+    flex-direction: column;
+    max-width: 1000px;
+    background: rgba(210, 240, 225, 0.9);
+    border-radius: 20px;
+    padding: 30px;
+    box-shadow: 0 0 30px rgba(100, 190, 170, 0.6);
+}
+
+.titulo {
+    width: 100%;
+    text-align: center;
+    font-size: 28px;
+    font-weight: bold;
+    color: #2f6f68;
+    margin-bottom: 20px;
+    font-family: "Georgia", serif;
+}
+
+.contenido {
+    display: flex;
+}
+
+        .imagen {
+            flex: 1;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+.imagen img {
+    width: 100%;
+    max-width: 420px;
+    border-radius: 15px;
+}
+
+        .poema {
+    flex: 1;
+    padding: 20px;
+    font-size: 18px;
+    line-height: 1.7;
+    white-space: pre-line;
+    max-height: 70vh;
+    overflow-y: auto;
+color: #024;
+}
+
+.poema::-webkit-scrollbar {
+    width: 8px;
+}
+
+.poema::-webkit-scrollbar-track {
+    background: rgba(180, 220, 205, 0.6);
+    border-radius: 10px;
+}
+
+.poema::-webkit-scrollbar-thumb {
+    background: #6fae9a;
+    border-radius: 10px;
+}
+
+.poema::-webkit-scrollbar-thumb:hover {
+    background: #4f8f7a;
+}
+
+
+        audio {
+            display: none;
+        }
+    </style>
+</head>
+<body>
+
+<!-- Música de fondo -->
+<audio id="musica" loop>
+    <source src="cancion.mp3" type="audio/mpeg">
+</audio>
+
+<button onclick="document.getElementById('musica').play()"
+style="
+position: fixed;
+bottom: 20px;
+right: 20px;
+background: #6fae9a;
+border: none;
+color: white;
+padding: 12px 18px;
+border-radius: 30px;
+font-size: 16px;
+cursor: pointer;
+box-shadow: 0 0 10px rgba(0,0,0,0.4);
+">
+dale click aqui >⩊<
+</button>
+
+    <div class="contenedor">
+<div class="titulo">
+    abigail, te amé aún antes de conocerte...
+</div>
+
+        <!-- Imagen o GIF -->
+<div class="contenido">
+
+    <div class="imagen">
+        <img src="amor.gif" alt="Mi amor">
+    </div>
+
+    <div class="poema">
+te miro quizas desde lejos
+y me invento la forma de tu respiracion
+guardo tu risa en el lago de mi alma
+como quien atesora una luz en medio de la noche
+y la enciendo cada vez que me falta el aliento.
+te miro dormir en mis pensamientos:
+tu frente apoyada en mi pecho imaginario,
+tu pelo abrazando el silencio,
+y me parece que ya hemos aprendido a tocarnos, a sentirnos
+aunque no sepa AUN la forma exacta de tus manos
+si tan solo supieras
+cuantas noches me duermo
+imaginando el peso de tu cabeza
+sobre mi
+como si el cuerpo ya supiera
+lo que el tiempo todavía no permite.
+y cuando por fin te tenga enfrente,
+cuando la distancia se canse de nosotros,
+no voy a preguntarte
+si eres real
+porque ya lo sabré
+porque mi corazón
+va a reconocerte antes que mis ojos
+pues fue mi alma
+la que se enamoró de ti
+y si alguna vez dudas
+de lo que sos,
+mírate a traves de mí
+piensa que 
+yo te veo
+y elijo quedarme <3
+    </div>
+
+</div>
+
+
+</body>
+</html>
